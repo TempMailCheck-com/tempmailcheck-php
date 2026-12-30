@@ -1,0 +1,72 @@
+{
+    "name": "tempmailcheck/tempmailcheck",
+    "description": "Official PHP client for the TempMailCheck API. Detect disposable, temporary and undeliverable email addresses at signup. Includes a Laravel validation rule.",
+    "type": "library",
+    "keywords": [
+        "tempmailcheck",
+        "disposable email",
+        "temporary email",
+        "throwaway email",
+        "burner email",
+        "email validation",
+        "email verification",
+        "signup",
+        "fraud prevention",
+        "api client",
+        "laravel",
+        "validation rule"
+    ],
+    "homepage": "https://tempmailcheck.com",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ganesh Bagaria"
+        }
+    ],
+    "support": {
+        "email": "support@tempmailcheck.com",
+        "docs": "https://tempmailcheck.com/docs",
+        "issues": "https://github.com/TempMailCheck-com/tempmailcheck-php/issues",
+        "source": "https://github.com/TempMailCheck-com/tempmailcheck-php"
+    },
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6 || ^10.5 || ^11.5 || ^12.0"
+    },
+    "suggest": {
+        "laravel/framework": "For the service provider, TempMailCheck facade and not_disposable validation rule (Laravel 9 to 13)."
+    },
+    "autoload": {
+        "psr-4": {
+            "TempMailCheck\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "TempMailCheck\\Tests\\": "tests/"
+        },
+        "exclude-from-classmap": [
+            "tests/Fixtures/"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "TempMailCheck\\Laravel\\TempMailCheckServiceProvider"
+            ],
+            "aliases": {
+                "TempMailCheck": "TempMailCheck\\Laravel\\Facades\\TempMailCheck"
+            }
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

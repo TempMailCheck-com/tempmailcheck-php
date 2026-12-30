@@ -11,7 +11,8 @@ use Illuminate\Contracts\Validation\ValidationRule;
 use TempMailCheck\Decision;
 use TempMailCheck\Laravel\EmailChecker;
 
-// Laravel 10+ has the ValidationRule interface; Laravel 9 only has Rule. Only one class is declared.
+// Laravel 10+ has the ValidationRule interface; Laravel 9 only has Rule. Only one class is declared,
+// and none outside Laravel, so class_exists() returns false there instead of a fatal error.
 
 if (interface_exists(ValidationRule::class)) {
     /**
@@ -46,7 +47,7 @@ if (interface_exists(ValidationRule::class)) {
             }
         }
     }
-} else {
+} elseif (interface_exists(Rule::class)) {
     /**
      * Laravel 9 version of the rule. Same behaviour.
      */

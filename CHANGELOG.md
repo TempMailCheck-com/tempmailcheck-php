@@ -4,6 +4,11 @@ All notable changes to this package are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the package uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-30
+
+### Fixed
+- The Laravel classes (rule, service provider, facade) declare nothing when Laravel isn't installed, so `class_exists()` and class-scanning tools no longer hit a fatal error in plain PHP projects.
+
 ## [1.0.0] - 2026-12-30
 
 First release.
@@ -22,4 +27,5 @@ First release.
   `config/tempmailcheck.php`, and the `NotDisposable` / `not_disposable` validation rule with per-address
   caching.
 
+[1.0.1]: https://github.com/TempMailCheck-com/tempmailcheck-php/releases/tag/v1.0.1
 [1.0.0]: https://github.com/TempMailCheck-com/tempmailcheck-php/releases/tag/v1.0.0

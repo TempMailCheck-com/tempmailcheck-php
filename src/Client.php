@@ -24,7 +24,7 @@ use TempMailCheck\Exception\TimeoutException;
  */
 class Client
 {
-    public const VERSION = '1.0.0';
+    public const VERSION = '1.0.1';
     public const DEFAULT_BASE_URL = 'https://api.tempmailcheck.com/v1';
     public const DEFAULT_TIMEOUT = 3.0;
     public const API_KEY_ENV = 'TEMPMAILCHECK_API_KEY';
